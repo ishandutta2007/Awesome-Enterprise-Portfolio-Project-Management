@@ -23,6 +23,7 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [⭐ Star History](#-star-history)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⚠️ Disclaimer](#️-disclaimer)
 
 ---
@@ -103,6 +104,14 @@ Sorted by GitHub star count (descending):
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update SaaS platforms or open-source PPM projects. Keep descriptions factual, include official links, and follow the existing table/badge formatting.
+
+## 💖 Support
+
+Thank you for exploring this repository! If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it for your own reference
+- 📢 **Sharing** it with your team or network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ## ⚠️ Disclaimer
 
