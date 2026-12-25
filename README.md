@@ -1,46 +1,41 @@
-# Awesome-Enterprise-Portfolio-Project-Management
+![Awesome Enterprise Portfolio & Project Management](assets/banner.svg)
 
-## Top Enterprise Portfolio & Project Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Portfolio-Project-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Enterprise Portfolio & Project Management (PPM)
 
+**Curated Directory of Enterprise Portfolio Management (PPM), Strategic Portfolio Management (SPM), Agile & SAFe Planning, Gantt Scheduling, Resource Allocation, and Open-Source Project Trackers**  
+*Last updated: December 2026*
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks the leading **SaaS/commercial platforms** and **open-source GitHub projects** for **Enterprise Portfolio & Project Management (PPM)**. Whether you are a PMO director, engineering manager, Agile coach, or enterprise architect, use this guide to compare multi-program roadmaps, capital budgeting, critical-path Gantt dependencies, team capacity leveling, and self-hosted project management suites.
 
-*Focused on Enterprise Portfolio Management (PPM), Agile & Scaled Agile (SAFe) Planning, Gantt Scheduling & Critical Path, Resource & Capacity Allocation, Work Management & Collaborative Kanban/Spreadsheet Trackers*  
+---
 
-**Last updated: December 2026**
+## 📑 Table of Contents
 
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Portfolio & Project Management (PPM)**. These platforms coordinate multi-program roadmaps, capital budgeting, Gantt chart critical-path dependencies, team capacity and resource leveling, Agile sprints, and cross-functional work tracking across engineering, IT, and business operations.
+## 📈 Sector Overview & Market Dynamics
 
+The global **Enterprise Project Portfolio Management (PPM)** and Strategic Portfolio Management (SPM) market is estimated at **$7.7 billion to $9.8 billion in 2026** (growing at ~11–12.6% CAGR), driven by enterprise AI adoption, hybrid-work resource optimization, and executive OKR alignment.
 
+The sector is **moderately concentrated at the enterprise core**—where legacy giants like Microsoft, Broadcom, SAP, and Planview hold entrenched Fortune 500 PMO deployments—while remaining **highly fragmented across mid-market and Agile work management layers**, where collaborative platforms like Atlassian, Smartsheet, Asana, monday.com, and ClickUp compete fiercely.
 
-**Examples** include SAP Enterprise Portfolio and Project Management (EPPM), Planview, Smartsheet, Asana, monday.com, Wrike, Atlassian Jira Align, Broadcom Clarity, Microsoft Project (Project for the Web / Planner), and ClickUp (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, enterprise PPM & Gantt suites (OpenProject, Redmine, ProjectLibre, Kimai), modern agile work & issue trackers (Plane, Huly, Taiga, Leantime, Vikunja, Kanboard), collaborative Smartsheet/Airtable-style work trackers (NocoDB, Baserow, Grist), and ERP-integrated project accounting (ERPNext, Odoo) — ideal for PMO directors, engineering managers, Agile coaches, and enterprise architects.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Revenue / Valuation |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +50,60 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[ClickUp](https://clickup.com)** | All-in-one productivity and project management platform uniting hierarchical Spaces/Folders/Lists, Gantt timelines, Kanban sprints, Docs, whiteboards, and time tracking. | **$9/user/month** (Core, billed annually; Business $17/user/mo) | **Free Forever** (unlimited users/tasks, 60–100 MB storage, 5 Spaces, 100 automations/mo) | **$300M+** ARR ($4B valuation) |
 | **[Wrike](https://wrike.com)** | Enterprise collaborative work management platform featuring cross-tagging across portfolios, dynamic request forms, critical-path Gantt charts, time tracking, and proofing approvals. | **$10/user/month** (Team, billed annually, 2–15 users; Business $25/user/mo) | **Free Forever** (unlimited users, 200 active tasks cap, 2 GB storage, no Gantt/automations) | **~$140M–$275M** est. ARR ($2.25B prior acquisition valuation) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
-
-
-- **[OpenProject (`opf/openproject`)](https://github.com)**  
-
-  Flagship enterprise-grade open-source Project and Portfolio Management (PPM) platform written in Ruby on Rails and Angular featuring multi-project Gantt charts, Agile/Scrum boards, time/cost budgeting, and wiki docs.
-
-
-
-- **[Plane (`makeplane/plane`)](https://github.com)**  
-
-  Modern, high-velocity open-source Jira, Linear, and Asana alternative offering Cycles/sprints, Modules, hierarchical sub-issues, Timeline/Gantt views, and collaborative Pages.
-
-
-
-- **[Huly (`hcengineering/platform`)](https://github.com)**  
-
-  All-in-one open-source enterprise workspace (ClickUp/Linear/Slack alternative) uniting project tracking, Kanban/list views, real-time team chat, Notion-like docs, and GitHub synchronization.
-
-
-
-- **[Redmine (`redmine/redmine`)](https://github.com)**  
-
-  Battle-tested, flexible open-source project management web application supporting hierarchical sub-projects, Gantt charts, calendars, role-based access control, time tracking, and a vast plugin ecosystem.
-
-
-
-- **[Taiga (`taigaio/taiga-back`)](https://github.com)**  
-
-  Intuitive, feature-rich open-source Agile project management platform designed for cross-functional Scrum and Kanban teams with backlog grooming, burndown charts, and epics.
-
-
-
-- **[Leantime (`Leantime/leantime`)](https://github.com)**  
-
-  Strategic open-source project and portfolio management system combining lean canvas strategy boards, OKRs, Gantt timelines, Kanban tasks, and retrospectives.
-
-
-
-- **[ProjectLibre (`projectlibre` / SourceForge)](https://projectlibre.com)**  
-
-  Leading open-source desktop alternative to Microsoft Project supporting full `.mpp` file compatibility, Work Breakdown Structures (WBS), critical-path Gantt charts, and Earned Value Management (EVM).
-
-
-
-- **[ERPNext (`frappe/erpnext` - Projects & Timesheets)](https://github.com)**  
-
-  Comprehensive open-source ERP integrating multi-project Gantt tasks, employee timesheets, resource allocation, expense claims, and project profitability directly into General Ledger accounting.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Project & Timesheets)](https://github.com)**  
-
-  Modular open-source enterprise suite offering visual Kanban tasks, Gantt project timelines, timesheet billing, field service scheduling, and cross-departmental resource planning.
-
-
-
-- **[NocoDB (`nocodb/nocodb`)](https://github.com)**  
-
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Smartsheet and Airtable alternative turning PostgreSQL or MySQL into a collaborative spreadsheet-database with Kanban, Gallery, Calendar, and form views for portfolio tracking.
 
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+  Modern, high-velocity open-source Jira, Linear, and Asana alternative offering Cycles/sprints, Modules, hierarchical sub-issues, Timeline/Gantt views, and collaborative Pages.
 
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source enterprise suite offering visual Kanban tasks, Gantt project timelines, timesheet billing, field service scheduling, and cross-departmental resource planning.
 
-- **[Baserow (`bram2w/baserow`) & Grist (`gristlabs/grist-core`)](https://github.com)**  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Comprehensive open-source ERP integrating multi-project Gantt tasks, employee timesheets, resource allocation, expense claims, and project profitability directly into General Ledger accounting.
 
-  Modern open-source no-code relational database and spreadsheet platforms empowering PMOs to build custom project portfolios, capacity trackers, and formula-driven budget rollups.
+- **[Huly (`hcengineering/platform`)](https://github.com/hcengineering/platform)** [![GitHub stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
+  All-in-one open-source enterprise workspace (ClickUp/Linear/Slack alternative) uniting project tracking, Kanban/list views, real-time team chat, Notion-like docs, and GitHub synchronization.
 
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+  Flagship enterprise-grade open-source Project and Portfolio Management (PPM) platform written in Ruby on Rails and Angular featuring multi-project Gantt charts, Agile/Scrum boards, time/cost budgeting, and wiki docs.
 
+- **[Leantime (`Leantime/leantime`)](https://github.com/Leantime/leantime)** [![GitHub stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
+  Strategic open-source project and portfolio management system combining lean canvas strategy boards, OKRs, Gantt timelines, Kanban tasks, and retrospectives.
 
-- **[Vikunja (`go-vikunja/vikunja`)](https://github.com)**  
+- **[Kanboard (`kanboard/kanboard`)](https://github.com/kanboard/kanboard)** [![GitHub stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers)  
+  Lightweight, battle-tested open-source Kanban project management software featuring WIP limits, swimlanes, subtasks, automated actions, and analytics.
 
-  Fast, self-hostable open-source to-do and project management platform written in Go and Vue featuring List, Gantt, Table, and Kanban views with CalDAV and Todoist/Trello import.
+- **[Baserow (`baserow/baserow`)](https://github.com/baserow/baserow)** [![GitHub stars](https://img.shields.io/github/stars/baserow/baserow?style=social&color=white)](https://github.com/baserow/baserow/stargazers)  
+  Open-source no-code database and collaborative work-tracking platform (Airtable/Smartsheet alternative) for building custom portfolio trackers, roadmaps, and operational workflows.
 
+- **[Redmine (`redmine/redmine`)](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+  Battle-tested, flexible open-source project management web application supporting hierarchical sub-projects, Gantt charts, calendars, role-based access control, time tracking, and a vast plugin ecosystem.
 
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Open-source enterprise time-tracking and project-budgeting platform supporting multi-user timesheets, customer/project invoicing, expense tracking, and resource utilization reporting.
 
-- **[Kanboard (`kanboard/kanboard`) & Wekan (`wekan/wekan`)](https://github.com)**  
+- **[Taiga (`taigaio/taiga-back`)](https://github.com/taigaio/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers)  
+  Intuitive, feature-rich open-source Agile project management platform designed for cross-functional Scrum and Kanban teams with backlog grooming, burndown charts, and epics.
 
-  Lightweight, battle-tested open-source Kanban boards supporting WIP (Work-In-Progress) limits, swimlanes, automated board rules, and strict self-hosted data privacy.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Portfolio-Project-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Portfolio-Project-Management&type=date&legend=top-left)
 
-- **[Planka (`plankanban/planka`)](https://github.com)**  
+---
 
-  Sleek, real-time open-source Kanban project tracking workspace built with React and Redux offering instant drag-and-drop boards, checklists, due dates, and file attachments.
+## 🤝 How to Contribute
 
+Contributions are welcome! Please open a Pull Request to add or update SaaS platforms or open-source PPM projects. Keep descriptions factual, include official links, and follow the existing table/badge formatting.
 
+## ⚠️ Disclaimer
 
-- **[Focalboard (`mattermost-community/focalboard`)](https://github.com)**  
-
-  Open-source project management tool (Trello/Asana/Notion alternative) providing Board, Table, Gallery, and Calendar views with standalone or Mattermost-integrated deployment.
-
-
-
-- **[Kimai (`kimai/kimai`)](https://github.com)**  
-
-  Popular open-source web-based time-tracking and resource utilization platform supporting multi-user project/activity logging, budget alerts, and client billing exports.
-
-
-
-- **[Tuleap (`Enalean/tuleap`)](https://github.com)**  
-
-  All-in-one open-source Agile and ALM (Application Lifecycle Management) suite supporting SAFe/Scrum/Kanban, requirements traceability, test management, and Git/CI integration.
-
-
-
-- **[Phabricator / Phorge (`phorgeit/phorge`)](https://github.com)**  
-
-  Community-maintained open-source engineering collaboration suite uniting Maniphest task/project boards, differential code review, repositories, and Phriction wikis.
-
-
-
-- **[Outline (`outline/outline`) & AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com)**  
-
-  Modern open-source collaborative knowledge bases and Notion-style project wikis housing PRDs, architecture specs, meeting notes, and project databases.
-
-
-
-- **[Apache Superset (`apache/superset`) & Metabase (`metabase/metabase`)](https://github.com)**  
-
-  Enterprise open-source Business Intelligence platforms layered over PPM databases to visualize portfolio health, resource utilization rates, burndown velocity, and budget variance.
-
-
-
-### Additional Strong Open-Source Options
+Pricing, free-tier limits, company revenue/valuation figures, and GitHub star counts are point-in-time estimates as of December 2026 and may change. Always verify current pricing and licensing directly with each vendor.
