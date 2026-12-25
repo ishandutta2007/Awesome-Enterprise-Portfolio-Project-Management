@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Enterprise Portfolio and Project Management (EPPM)](https://sap.com)**  
-
-  Enterprise PPM solution tightly integrated with SAP S/4HANA uniting strategic portfolio budgeting, R&D/capital project structures (WBS), resource staffing, and real-time financial controlling.
-
-
-
-- **[Planview (Portfolios, AgilePlace & AdaptiveWork)](https://planview.com)**  
-
-  Leading Enterprise Portfolio Management and Value Stream Management platform connecting strategic executive OKRs to Agile delivery, capacity planning, and financial roadmaps.
-
-
-
-- **[Smartsheet](https://smartsheet.com)**  
-
-  Enterprise work management and project portfolio platform combining a familiar spreadsheet grid interface with automated Gantt charts, resource management (Resource Management by Smartsheet), and approval workflows.
-
-
-
-- **[Asana](https://asana.com)**  
-
-  Collaborative work management platform enabling organizations to align company-wide Goals, multi-project Portfolios, timeline dependencies, and automated cross-team workflows.
-
-
-
-- **[monday.com (monday work management & monday dev)](https://monday.com)**  
-
-  Flexible Work OS offering customizable visual boards, Gantt/timeline views, workload resource widgets, no-code automations, and portfolio roll-up dashboards.
-
-
-
-- **[Wrike](https://wrike.com)**  
-
-  Enterprise collaborative work management platform featuring cross-tagging across portfolios, dynamic request forms, critical-path Gantt charts, time tracking, and proofing approvals.
-
-
-
-- **[Atlassian Jira Align & Jira Cloud](https://atlassian.com)**  
-
-  Enterprise Agile planning platform connecting executive strategy and Scaled Agile Framework (SAFe) roadmaps directly to team-level Jira epics, sprints, and dependencies.
-
-
-
-- **[Broadcom Clarity](https://broadcom.com)**  
-
-  Enterprise Digital Product and Project Portfolio Management suite specializing in investment governance, financial forecasting, resource capacity modeling, and value-stream alignment.
-
-
-
-- **[Microsoft Project & Microsoft Planner](https://microsoft.com)**  
-
-  Ubiquitous enterprise project scheduling suite supporting Work Breakdown Structures (WBS), critical-path Gantt dependencies, resource leveling, and Microsoft Teams/Power BI integration.
-
-
-
-- **[ClickUp](https://clickup.com)**  
-
-  All-in-one productivity and project management platform uniting hierarchical Spaces/Folders/Lists, Gantt timelines, Kanban sprints, Docs, whiteboards, and time tracking.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Revenue / Valuation |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Project & Microsoft Planner](https://microsoft.com)** | Ubiquitous enterprise project scheduling suite supporting Work Breakdown Structures (WBS), critical-path Gantt dependencies, resource leveling, and Microsoft Teams/Power BI integration. | **$10/user/month** (Planner Plan 1, billed annually; Plan 3 at $30/user/mo) | **30-day free trial** (Planner Plan 1 & Project Plan 3; requires credit card, auto-renews) | **$331.84B** annual revenue (FY2026) |
+| **[Broadcom Clarity](https://broadcom.com)** | Enterprise Digital Product and Project Portfolio Management suite specializing in investment governance, financial forecasting, resource capacity modeling, and value-stream alignment. | **~$50–$150/user/month** (enterprise quote-based; varies by deployment & role) | **Guided sales demo / POC only** (no public self-service free trial) | **$106.53B** annual revenue (FY2026) |
+| **[SAP Enterprise Portfolio and Project Management (EPPM)](https://sap.com)** | Enterprise PPM solution tightly integrated with SAP S/4HANA uniting strategic portfolio budgeting, R&D/capital project structures (WBS), resource staffing, and real-time financial controlling. | **~$40–$130+/user/month** (per Active User, S/4HANA add-on; quote-based) | **30-day basic trial** (SAP Project & Resource Management shared tenant with sample data) | **€36.8B (~$40B+)** annual revenue (FY2025) |
+| **[Atlassian Jira Align & Jira Cloud](https://atlassian.com)** | Enterprise Agile planning platform connecting executive strategy and Scaled Agile Framework (SAFe) roadmaps directly to team-level Jira epics, sprints, and dependencies. | **$7.00–$8.50/user/month** (Jira Cloud Standard; Jira Align from **$77,400/yr** for 50 users) | **Free Forever** (Jira Cloud: up to 10 users, 2 GB storage, 100 automations/mo; Jira Align: no free trial) | **$6.57B** annual revenue (TTM ~$6.9B) |
+| **[monday.com (monday work management & monday dev)](https://monday.com)** | Flexible Work OS offering customizable visual boards, Gantt/timeline views, workload resource widgets, no-code automations, and portfolio roll-up dashboards. | **$9/seat/month** (Basic, billed annually, min 3 seats; Standard $12, Pro $19) | **Free Forever** (up to 2 seats, 3 boards, 200 items, 500 MB storage, 0 automations) | **$1.23B** annual revenue (FY2025; TTM ~$1.42B) |
+| **[Smartsheet](https://smartsheet.com)** | Enterprise work management and project portfolio platform combining a familiar spreadsheet grid interface with automated Gantt charts, resource management (Resource Management by Smartsheet), and approval workflows. | **$9/member/month** (Pro, billed annually, max 10 members; Business $19/member/mo) | **30-day free trial** (Business-tier features; read-only for 30 days after expiry) | **$1.13B** ARR ($8.4B acquisition valuation) |
+| **[Asana](https://asana.com)** | Collaborative work management platform enabling organizations to align company-wide Goals, multi-project Portfolios, timeline dependencies, and automated cross-team workflows. | **$10.99/user/month** (Starter, billed annually; Advanced $24.99/user/mo) | **Free Forever** (Personal: up to 2 users, unlimited tasks/projects, 100 MB/file, no Gantt/rules) | **$846M** annual revenue (TTM) |
+| **[Planview (Portfolios, AgilePlace & AdaptiveWork)](https://planview.com)** | Leading Enterprise Portfolio Management and Value Stream Management platform connecting strategic executive OKRs to Agile delivery, capacity planning, and financial roadmaps. | **~$60–$100/user/month** (AdaptiveWork est.; enterprise contracts start ~$33,000/yr) | **30-day free trial** (AgilePlace & ProjectPlace; full team functionality) | **~$500M** est. annual revenue ($1.6B acquisition valuation) |
+| **[ClickUp](https://clickup.com)** | All-in-one productivity and project management platform uniting hierarchical Spaces/Folders/Lists, Gantt timelines, Kanban sprints, Docs, whiteboards, and time tracking. | **$9/user/month** (Core, billed annually; Business $17/user/mo) | **Free Forever** (unlimited users/tasks, 60–100 MB storage, 5 Spaces, 100 automations/mo) | **$300M+** ARR ($4B valuation) |
+| **[Wrike](https://wrike.com)** | Enterprise collaborative work management platform featuring cross-tagging across portfolios, dynamic request forms, critical-path Gantt charts, time tracking, and proofing approvals. | **$10/user/month** (Team, billed annually, 2–15 users; Business $25/user/mo) | **Free Forever** (unlimited users, 200 active tasks cap, 2 GB storage, no Gantt/automations) | **~$140M–$275M** est. ARR ($2.25B prior acquisition valuation) |
 
 
 
